@@ -1,4 +1,4 @@
-# AniMix Popout Area Windows
+
 The addon is about users having more options for how they want to work with Blender ui
 
 ***
