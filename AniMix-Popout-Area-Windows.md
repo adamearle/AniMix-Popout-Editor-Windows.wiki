@@ -1,4 +1,4 @@
-# AniMix Area Type Popout Windows
+# AniMix Popout Area Windows
 The addon is about users having more options for how they want to work with Blender ui
 
 ***
@@ -12,4 +12,3 @@ You can support the future of hybrid animation and its development by purchasing
 
 ### Demo of Addon
 https://github.com/adamearle/AniMix-Popout-Windows/assets/16330340/a69af94e-f313-49a6-a771-6a666ea0658c
-
